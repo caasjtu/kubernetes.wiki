@@ -17,3 +17,5 @@ interesting - scheduler, kubelet, apiserver, proxy, controllers, etc.
 Start at main() and trace through code.  Every time you find something that
 doesn't make sense - hack.  Add comments, rename variables, refactor
 functions, etc until it is clearer.  Send pull requests.
+
+5. Take a look at "starter projects", labeled [help-wanted](https://github.com/GoogleCloudPlatform/kubernetes/labels/status%2Fhelp-wanted).
