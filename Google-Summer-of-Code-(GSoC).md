@@ -1,5 +1,7 @@
 Project ideas are labeled with [kind/gsoc](https://github.com/GoogleCloudPlatform/kubernetes/labels/kind%2Fgsoc). If there's a project you're interested in, comment on the issue, and we'll try to scope it better. You can also reach out on our IRC channel (#google-containers) or Google group (google-containers@googlegroups.com). Note that this is the first time we've participated in GSoC and are still learning the process.
 
+[GSoC homepage](http://google-melange.appspot.com/gsoc/homepage/google/gsoc2015)
+
 Tips for getting started:
 
 1. Learn go.  Just doing to golang tour should be sufficient.
