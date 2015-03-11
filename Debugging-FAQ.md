@@ -25,7 +25,7 @@ You can browse the contents of etcd with [etcdctl](https://github.com/coreos/etc
     * on master: apiserver, controller, scheduler, etcd
       * IMPORTANT: Some older turnup instructions don't include the scheduler. Ensure the scheduler is running on the master host.
     * on nodes: proxy, kubelet, docker
-  * Ensure all k8s components have --etcd_servers set correctly on the command line (if it isn't, you should see error messages in their logs)
+  * Ensure all k8s components have --api_servers set correctly on the command line (if it isn't, you should see error messages in their logs)
     * If it's not set, your networking setup may be broken, since it is usually initialized from the IP address of kubernetes-master, such as in cluster/saltbase/salt/apiserver/default
 
 ## By symptom
