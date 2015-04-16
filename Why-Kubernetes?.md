@@ -21,3 +21,5 @@ Kubernetes builds upon a [decade and a half of experience at Google running prod
 * **cloud and OS distribution portability**: run on Ubuntu or RHEL, on prem or GCE; makes sense for build and test environments as well as for deployment
 * **resource isolation**: predictable application performance
 * **resource utilization**: high efficiency and density
+
+[Article about why Spotify chose containers.](http://www.pwc.com/us/en/technology-forecast/2014/cloud-computing/features/open-source-application-deployment-containers.jhtml)
