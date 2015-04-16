@@ -4,5 +4,6 @@
 * [User FAQ](User-FAQ)
 * [Developer FAQ](Developer-FAQ)
 * [Debugging FAQ](Debugging-FAQ)
+* [Services FAQ](Services-FAQ)
 * [Kubernetes Community Projects](Kubernetes-Community)
 * [Media](Media)
