@@ -25,3 +25,5 @@ Kubernetes builds upon a [decade and a half of experience at Google running prod
 [Article about why Spotify chose containers.](http://www.pwc.com/us/en/technology-forecast/2014/cloud-computing/features/open-source-application-deployment-containers.jhtml)
 
 [Background on what containers are.](http://aucouranton.com/2014/06/13/linux-containers-parallels-lxc-openvz-docker-and-more/)
+
+![Architecture Diagram](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/README.md?raw=true "Architecture overview")
