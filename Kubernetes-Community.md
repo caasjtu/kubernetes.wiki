@@ -22,6 +22,7 @@
 * [Kubernetes on Bosh](https://github.com/CloudCredo/kubernetes-release)
 * [Ruby client](https://github.com/Ch00k/kubr)
 * [Ansible playbooks for deploying Kubernetes](https://github.com/eparis/kubernetes-ansible)
+* [Oh-my-vagrant](https://ttboj.wordpress.com/2015/05/02/kubernetes-clusters-with-oh-my-vagrant/)
 
 ## Walkthroughs and usage tips
 * [Under the hood of Cloud Computing: detailed application walkthrough](http://cloud-mechanic.blogspot.com/)
