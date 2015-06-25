@@ -1,6 +1,6 @@
 # Why Kubernetes?
 
-Kubernetes is a system for managing containerized applications across multiple hosts, providing basic mechanisms for deployment, maintenance, and scaling of applications.
+Kubernetes is a system for managing containerized applications across multiple hosts, and provides an infrastructure platform for automating application deployment, scaling, and operations.
 
 Kubernetes is:
 * **lean**: lightweight, simple, accessible
