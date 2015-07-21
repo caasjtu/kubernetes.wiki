@@ -1,6 +1,6 @@
 # Why Kubernetes?
 
-Kubernetes is an infrastructure platform for automating deployment, scaling, and operations of containerized applications.
+Kubernetes is an open-source platform for automating deployment, scaling, and operations of application containers. It schedules containers across clusters of hosts.
 
 Kubernetes enables you to respond quickly to customer demand by scaling or rolling out new features and to make maximal use of your hardware.
 
