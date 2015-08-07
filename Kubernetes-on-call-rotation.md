@@ -22,9 +22,3 @@ If you can not serve your shift, and you know this ahead of time, it is your res
    * [http://stackoverflow.com/questions/tagged/kubernetes](StackOverflow): Your job is to watch for new topics.  If you are not equipped to respond, it is your job to redirect to someone who can.
 
 If you are not on duty you *DO NOT* need to do these things.  You are free to focus on "real work".
-
-## Frequently Asked Questions
-
-*How do I know whether someone has signed a CLA?*
-
-Check go/cla-signers.
