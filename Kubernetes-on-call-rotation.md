@@ -13,11 +13,16 @@ If you can not serve your shift, and you know this ahead of time, it is your res
    * GitHub [https://github.com/GoogleCloudPlatform/kubernetes/issues](issues) and [https://github.com/GoogleCloudPlatform/kubernetes/pulls](pull requests):  Your job is to be the first responder to all new issues and PRs.  If you are not equipped to do this (which is fine!), it is your job to seek guidance!.
       * All incoming issues should be tagged with the right labels:
          * a team label (team/X)
-           * Current teams and team assignments also have corresponding [github teams](https://github.com/orgs/kubernetes/teams?utf8=%E2%9C%93&query=goog-)
+           * Current teams and team assignments also have corresponding github teams
+             * [Google teams](https://github.com/orgs/kubernetes/teams?utf8=%E2%9C%93&query=goog-)
+             * [Redhat teams](https://github.com/orgs/kubernetes/teams?utf8=%E2%9C%93&query=rh-)
+             * [SIGs](https://github.com/orgs/kubernetes/teams?utf8=%E2%9C%93&query=sig-)
          * the kind/support label if it is a request for help, rather than a code or doc bug
          * a priority label (priority/pX) is optional.  If not applied the owner of that team will manage priorities.
          * issues do not need a reviewer assigned initially
       * All incoming PRs should be assigned a reviewer. 
+        * An auto-assigner is [in progress](https://github.com/kubernetes/kubernetes/pull/12365/files)
+        * When in doubt, choose a TL or team maintainer of the most relevant team; they can delegate
    * [irc://irc.freenode.net/#google-containers](IRC) (irc.freenode.net #google-containers): Your job is to be on IRC, watching for questions and answering or redirecting as needed.
    * [https://groups.google.com/forum/#!forum/google-containers](Email/Groups): Your job is to watch for new questions.  If you are not equipped to respond, it is your job to redirect to someone who can.
    * [http://stackoverflow.com/questions/tagged/kubernetes](StackOverflow): Your job is to watch for new topics.  If you are not equipped to respond, it is your job to redirect to someone who can.
