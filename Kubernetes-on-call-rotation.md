@@ -31,5 +31,5 @@ If you are not on duty you *DO NOT* need to do these things.  You are free to fo
 
 ## Contact information
 
-@k8s-oncall will reach the current person on call.
+[@k8s-oncall](https://github.com/k8s-oncall) will reach the current person on call.
 
