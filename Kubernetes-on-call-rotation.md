@@ -42,10 +42,10 @@ Note that Kubernetes will occasionally enter code slush/freeze, prior to milesto
    * [https://groups.google.com/forum/#!forum/google-containers](Email/Groups): Respond to any thread that has no responses and is more than 6 hours old (over time we will lengthen this timeout to allow community responses). If you are not equipped to respond, it is your job to redirect to someone who can.
 
 In general, try to direct support questions to:
-1. Documentation, such as the [user guide](../docs/user-guide/README.md) and [troubleshooting guide](../docs/troubleshooting.md)
+1. Documentation, such as the [user guide](https://github.com/kubernetes/kubernetes/blob/master/docs/user-guide/README.md) and [troubleshooting guide](https://github.com/kubernetes/kubernetes/blob/master/docs/troubleshooting.md)
 2. Stackoverflow
 
-If you answer a question (in any of the above forums) that you think might be useful for someone else in the future, *please add it to one of the FAQs*: [[https://github.com/kubernetes/kubernetes/wiki/User-FAQ][User FAQ]], [[https://github.com/kubernetes/kubernetes/wiki/Developer-FAQ][Developer FAQ]], [[https://github.com/kubernetes/kubernetes/wiki/Debugging-FAQ][Debugging FAQ]]. Getting it into the FAQ is more important than polish. Please indicate the date it was added, so people can judge the likelihood that it is out-of-date (and please correct any FAQ entries that you see contain out-of-date information).
+If you answer a question (in any of the above forums) that you think might be useful for someone else in the future, *please add it to one of the FAQs*: [User-FAQ], [Developer-FAQ], [Debugging-FAQ]. Getting it into the FAQ is more important than polish. Please indicate the date it was added, so people can judge the likelihood that it is out-of-date (and please correct any FAQ entries that you see contain out-of-date information).
 
 ## Build-copping
 
@@ -53,7 +53,7 @@ If you answer a question (in any of the above forums) that you think might be us
   * [Have been LGTMd](https://github.com/kubernetes/kubernetes/labels/lgtm)
   * Pass Travis and Shippable.
   * Author has signed CLA if applicable.
-* If you are a weekend oncall, [never merge PRs](../docs/devel/collab.md), instead add the label "lgtm" to the PRs once they have been LGTMd and passed Travis and Shippable; this will make them easy to find by the next oncall, who will merge them.
+* If you are a weekend oncall, [never merge PRs](https://github.com/kubernetes/kubernetes/blob/master/docs/devel/collab.md), instead add the label "lgtm" to the PRs once they have been LGTMd and passed Travis and Shippable; this will make them easy to find by the next oncall, who will merge them.
   * When the build is broken, roll back the PRs responsible ASAP
   * When E2E tests are unstable, a "merge freeze" may be instituted. During a merge freeze:
     * Who ever a PR is assigned to for review, should only label it "lgtm" but not merge it.
@@ -65,4 +65,3 @@ If you answer a question (in any of the above forums) that you think might be us
 ## Contact information
 
 [@k8s-oncall](https://github.com/k8s-oncall) will reach the current person on call.
-
