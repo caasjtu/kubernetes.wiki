@@ -1,3 +1,5 @@
+For up-to-date "Media" content, see our page on Kubernetes.io @ http://kubernetes.io/media/
+
 ## Presentations
 
 * [CloudOpen 2014](https://speakerdeck.com/jbeda/managed-containers-open-source-and-google)
