@@ -46,7 +46,25 @@ In general, try to direct support questions to:
 1. Documentation, such as the [user guide](https://github.com/kubernetes/kubernetes/blob/master/docs/user-guide/README.md) and [troubleshooting guide](https://github.com/kubernetes/kubernetes/blob/master/docs/troubleshooting.md)
 2. Stackoverflow
 
-If you answer a question (in any of the above forums) that you think might be useful for someone else in the future, *please add it to one of the FAQs*: [User-FAQ], [Developer-FAQ], [Debugging-FAQ]. Getting it into the FAQ is more important than polish. Please indicate the date it was added, so people can judge the likelihood that it is out-of-date (and please correct any FAQ entries that you see contain out-of-date information).
+If you see questions on a forum other than Stackoverflow, try to redirect them to Stackoverflow. Example response:
+
+    Please direct your questions to stackoverflow. 
+
+    We are trying to consolidate the channels to which questions for help/support are posted so that we can improve our efficiency in responding to your requests, and to make it easier for you to find answers to frequently asked questions and how to address common use cases. 
+
+    We regularly see messages posted in multiple forums, with the full response thread only in one place or, worse, spread across multiple forums. Also, the large volume of support issues on github is making it difficult for us to use issues to identify real bugs.
+
+    The Kubernetes team scans stackoverflow on a regular basis, and will try to ensure your questions don't go unanswered.
+
+    Before posting a new question, please search stackoverflow for answers to similar questions, and also familiarize yourself with:
+      * [the user guide](http://kubernetes.io/v1.0/)
+      * [the troubleshooting guide](http://kubernetes.io/v1.0/docs/troubleshooting.html)
+
+    Again, thanks for using Kubernetes.
+
+    The Kubernetes Team
+
+If you answer a question (in any of the above forums) that you think might be useful for someone else in the future, *please add it to one of the FAQs*: [User FAQ](User-FAQ), [Developer FAQ](Developer-FAQ), [Debugging FAQ](Debugging-FAQ). Getting it into the FAQ is more important than polish. Please indicate the date it was added, so people can judge the likelihood that it is out-of-date (and please correct any FAQ entries that you see contain out-of-date information).
 
 ## Build-copping
 
