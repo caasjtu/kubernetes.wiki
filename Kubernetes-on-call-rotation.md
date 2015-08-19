@@ -19,7 +19,7 @@ Note that Kubernetes will occasionally enter code slush/freeze, prior to milesto
 
 ## Traffic sources and responsibilities
 
-   * GitHub [https://github.com/kubernetes/kubernetes/issues](issues) and [https://github.com/kubernetes/kubernetes/pulls](pull requests):  Your job is to be the first responder to all new issues and PRs.  If you are not equipped to do this (which is fine!), it is your job to seek guidance!
+   * GitHub [https://github.com/kubernetes/kubernetes/issues](https://github.com/kubernetes/kubernetes/issues) and [https://github.com/kubernetes/kubernetes/pulls](https://github.com/kubernetes/kubernetes/pulls):  Your job is to be the first responder to all new issues and PRs.  If you are not equipped to do this (which is fine!), it is your job to seek guidance!
       * All incoming issues should be tagged with the right labels:
          * a team label (team/X)
            * For issues that overlap teams, you can use multiple team labels
