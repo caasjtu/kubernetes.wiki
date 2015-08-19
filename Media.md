@@ -1,4 +1,4 @@
-**Update:** For up-to-date "Media" content, see our page on Kubernetes.io @ http://kubernetes.io/media/
+<b><font color="red">Update:</font></b> For up-to-date "Media" content, see our page on Kubernetes.io @ http://kubernetes.io/media/
 
 ## Presentations
 
