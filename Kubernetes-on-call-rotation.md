@@ -16,6 +16,7 @@ Note that Kubernetes will occasionally enter code slush/freeze, prior to milesto
 
    * Ensure you have [write access to http://github.com/kubernetes/kubernetes](https://github.com/orgs/kubernetes/teams/kubernetes-maintainers)
       * Test your admin access by e.g. adding a label to an issue.
+
 ## Traffic sources and responsibilities
 
    * GitHub [https://github.com/kubernetes/kubernetes/issues](issues) and [https://github.com/kubernetes/kubernetes/pulls](pull requests):  Your job is to be the first responder to all new issues and PRs.  If you are not equipped to do this (which is fine!), it is your job to seek guidance!
