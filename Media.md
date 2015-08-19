@@ -1,4 +1,4 @@
-### Update: ### 
+#### Update: 
 
 For up-to-date "Media" content, see our page on Kubernetes.io @ http://kubernetes.io/media/
 
