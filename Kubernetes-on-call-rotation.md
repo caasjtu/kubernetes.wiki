@@ -48,7 +48,7 @@ In general, try to direct support questions to:
 
 If you see questions on a forum other than Stackoverflow, try to redirect them to Stackoverflow. Example response:
 
-    Please direct your questions to [stackoverflow](http://stackoverflow.com/questions/tagged/kubernetes). 
+    Please repost your question to [stackoverflow](http://stackoverflow.com/questions/tagged/kubernetes). 
 
     We are trying to consolidate the channels to which questions for help/support are posted so that we can improve our efficiency in responding to your requests, and to make it easier for you to find answers to frequently asked questions and how to address common use cases. 
 
