@@ -27,7 +27,6 @@ Note that Kubernetes will occasionally enter code slush/freeze, prior to milesto
              * [Google teams](https://github.com/orgs/kubernetes/teams?utf8=%E2%9C%93&query=goog-)
              * [Redhat teams](https://github.com/orgs/kubernetes/teams?utf8=%E2%9C%93&query=rh-)
              * [SIGs](https://github.com/orgs/kubernetes/teams?utf8=%E2%9C%93&query=sig-)
-         * the kind/support label if it is a request for help, rather than a code or doc bug
          * a priority label (priority/pX) is optional.  If not applied the owner of that team will manage priorities.
            * if the issue to reporting broken builds, broken e2e tests, or other obvious P0 issues, label the issue with priority/P0 and assign it to someone
          * non-P0 issues do not need a reviewer assigned initially
