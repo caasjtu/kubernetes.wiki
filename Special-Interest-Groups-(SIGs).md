@@ -15,7 +15,7 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 * Auto-scaling: kubernetes-sig-autoscaling@googlegroups.com
 * Federation: kubernetes-sig-federation@googlegroups.com
 * Network: kubernetes-sig-network@googlegroups.com
-* Scalability
+* Scalability:
 * Storage: kubernetes-sig-storage@googlegroups.com
 * Testing: kubernetes-sig-testing@googlegroups.com
 
