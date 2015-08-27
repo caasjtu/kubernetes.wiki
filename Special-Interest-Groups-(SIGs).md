@@ -12,11 +12,12 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 
 ## Groups
 
-* Scalability
-* Network: kubernetes-sig-network@googlegroups.com
-* Storage: kubernetes-sig-storage@googlegroups.com
-* Federation: kubernetes-sig-federation@googlegroups.com
 * Auto-scaling: kubernetes-sig-autoscaling@googlegroups.com
+* Federation: kubernetes-sig-federation@googlegroups.com
+* Network: kubernetes-sig-network@googlegroups.com
+* Scalability
+* Storage: kubernetes-sig-storage@googlegroups.com
+* Testing: kubernetes-sig-testing@googlegroups.com
 
 ## Other possible groups
 
@@ -27,5 +28,4 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 * Resource management, scheduling, QoS
 * Cloud provider API, cluster deployment
 * Big data workloads
-* Testing, verification, conformance
 * Change, event, and metric history, analytics, accounting, and reporting
