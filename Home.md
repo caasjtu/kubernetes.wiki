@@ -1,9 +1,3 @@
-* [Why Kubernetes?](Why-Kubernetes%3F)
-* [Kubernetes homepage](http://kubernetes.io)
-* [Kubernetes github home](https://github.com/GoogleCloudPlatform/kubernetes)
-* [User FAQ](User-FAQ)
-* [Developer FAQ](Developer-FAQ)
-* [Debugging FAQ](Debugging-FAQ)
-* [Services FAQ](Services-FAQ)
-* [Kubernetes Community Projects](Kubernetes-Community)
-* [Media](Media)
+Primary documentation is on http://kubernetes.io. 
+
+Project wiki pages are on the right.
