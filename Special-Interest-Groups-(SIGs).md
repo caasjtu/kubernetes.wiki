@@ -1,0 +1,31 @@
+Special interest groups are for discussing subtopics within the broader Kubernetes project among interested contributors.
+
+## Mechanics
+
+* Create a mailing list with at least 2 owners: kubernetes-sig-foo@googlegroups.com
+* Ask a repo maintainer to create a github label: team/sig-foo
+* Create a new slack.com URL (kubernetes-sig-foo.slack.com)
+* Organize hangouts as needed. No need to wait for Friday Community Hangout to discuss. Can report summary if SIG activities there.
+* Use existing proposal and PR process
+* Announce new SIG on kubernetes-dev@googlegroups.com and ask a repo maintainer to add it to this wiki
+* Submit a PR to add any SIG-related docs, schedules, roadmaps, etc. to docs/devel/sigs/
+
+## Groups
+
+* Scalability
+* Network: kubernetes-sig-network@googlegroups.com
+* Storage: kubernetes-sig-storage@googlegroups.com
+* Federation: kubernetes-sig-federation@googlegroups.com
+* Auto-scaling: kubernetes-sig-autoscaling@googlegroups.com
+
+## Other possible groups
+
+* Resource brokers: Kubernetes-Mesos, YARN
+* UI
+* CLI and configuration
+* Multi-tenancy, identity, auth, security (kerberos, encryption etc)
+* Resource management, scheduling, QoS
+* Cloud provider API, cluster deployment
+* Big data workloads
+* Testing, verification, conformance
+* Change, event, and metric history, analytics, accounting, and reporting
