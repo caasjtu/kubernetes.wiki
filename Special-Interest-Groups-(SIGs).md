@@ -2,7 +2,8 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 
 ## Mechanics
 
-* Create a mailing list with at least 2 owners: kubernetes-sig-foo@googlegroups.com
+* Create a group with at least 2 owners: kubernetes-sig-foo@googlegroups.com
+  * Put a description of the topic in the welcome message
 * Ask a repo maintainer to create a github label, if one doesn't already exist: area/foo
 * Create a new slack.com team (kubernetes-sig-foo.slack.com)
 * Organize hangouts as needed. No need to wait for Friday Community Hangout to discuss. Can report summary of SIG activities there.
