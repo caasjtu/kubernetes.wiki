@@ -18,13 +18,14 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 * Network: kubernetes-sig-network@googlegroups.com
 * Scalability: https://k8scale.slack.com/messages
 * Storage: kubernetes-sig-storage@googlegroups.com
+* Configuration: kubernetes-sig-config@googlegroups.com
 * Testing: kubernetes-sig-testing@googlegroups.com
 
 ## Other possible groups
 
 * Resource brokers: Kubernetes-Mesos, YARN
 * UI
-* CLI and configuration
+* CLI
 * Multi-tenancy, identity, auth, security (kerberos, encryption etc)
 * Resource management, scheduling, QoS
 * Cloud provider API, cluster deployment
