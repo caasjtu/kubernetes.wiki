@@ -25,7 +25,6 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 ## Other possible groups
 
 * Resource brokers: Kubernetes-Mesos, YARN
-* UI
 * CLI
 * Multi-tenancy, identity, auth, security (kerberos, encryption etc)
 * Resource management, scheduling, QoS
