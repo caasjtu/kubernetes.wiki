@@ -1,8 +1,8 @@
 Tentative. Work in progress.
 
 * Scalability
-  * 1000 nodes
-  * 100 pods per node
+  * More nodes
+  * More pods per node (for large nodes, overcommit)
 
 * Wrap up features that were in flight during the 1.1 timeframe
   * Auto-scaling APIs
