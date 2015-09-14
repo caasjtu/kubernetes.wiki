@@ -42,7 +42,7 @@ Note that Kubernetes will occasionally enter code slush/freeze, prior to milesto
      * Direct poorly formulated questions to [stackoverflow's tips about how to ask](http://stackoverflow.com/help/how-to-ask)
      * Direct off-topic questions to [stackoverflow's policy](http://stackoverflow.com/help/on-topic)
    * [IRC](irc://irc.freenode.net/#google-containers) (irc.freenode.net #google-containers): Your job is to be on IRC, watching for questions and answering or redirecting as needed. Also check out the [IRC logs](https://botbot.me/freenode/google-containers/).
-   * [https://groups.google.com/forum/#!forum/google-containers](Email/Groups): Respond to any thread that has no responses and is more than 6 hours old (over time we will lengthen this timeout to allow community responses). If you are not equipped to respond, it is your job to redirect to someone who can.
+   * [Email/Groups](https://groups.google.com/forum/#!forum/google-containers): Respond to any thread that has no responses and is more than 6 hours old (over time we will lengthen this timeout to allow community responses). If you are not equipped to respond, it is your job to redirect to someone who can.
 
 In general, try to direct support questions to:
 1. Documentation, such as the [user guide](https://github.com/kubernetes/kubernetes/blob/master/docs/user-guide/README.md) and [troubleshooting guide](https://github.com/kubernetes/kubernetes/blob/master/docs/troubleshooting.md)
