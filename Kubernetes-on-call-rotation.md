@@ -37,7 +37,7 @@ Note that Kubernetes will occasionally enter code slush/freeze, prior to milesto
       * Keep in mind that you can @ mention people in an issue/PR to bring it to their attention without assigning it to them. You can also @ mention github teams, such as @kubernetes/goog-ux or @kubernetes/kubectl
       * If you need help triaging an issue or PR, consult with (or assign it to) @brendandburns, @thockin, or @bgrant0607.
       * Be fair to the next person in rotation: try to ensure that every issue that gets filed while you are on duty is handled. It's useful to query all PRs/issues without the appropriate labels (using `-label:foo` search filters).
-   * [http://stackoverflow.com/questions/tagged/kubernetes](StackOverflow): Respond to any thread that has no responses and is more than 6 hours old (over time we will lengthen this timeout to allow community responses). If you are not equipped to respond, it is your job to redirect to someone who can.
+   * [StackOverflow](http://stackoverflow.com/questions/tagged/kubernetes): Respond to any thread that has no responses and is more than 6 hours old (over time we will lengthen this timeout to allow community responses). If you are not equipped to respond, it is your job to redirect to someone who can.
      * [Query for unanswered Kubernetes questions](http://stackoverflow.com/search?q=%5Bkubernetes%5D+answers%3A0)
      * Direct poorly formulated questions to [stackoverflow's tips about how to ask](http://stackoverflow.com/help/how-to-ask)
      * Direct off-topic questions to [stackoverflow's policy](http://stackoverflow.com/help/on-topic)
