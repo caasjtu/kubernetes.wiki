@@ -15,6 +15,26 @@ As discussed in [Docker's documentation](http://docs.docker.com/reference/builde
 { "command": [ "sh", "-c", "redis-server /etc/redis/redis.conf --slaveof $SERVICE_HOST $REDIS_MASTER_SERVICE_PORT"] }
 ```
 
+## How can I ensure that at most one of my pods is scheduled on each node?
+
+The Kubernetes scheduler spreads pods with the same labels (e.g., spawned by the same ReplicationController) and pods targeted by the same Service by default. However, if you need a hard guarantee that no two of the pods will schedule on the same node, request a `hostPort` for one of the containers in the pod. The scheduler will ensure that at most one pod uses a given host port on any node. For example:
+```yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: hello
+  labels:
+    app: hello
+    environment: testing
+spec:
+  containers:
+   - name: hello
+     image: quay.io/kelseyhightower/hello
+     ports:
+      - containerPort: 80
+        hostPort: 80
+```
+
 ## Why can't my containers find the service they need to connect to?
 
 You need to create the service before creating the pods that will connect to the service. 
