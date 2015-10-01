@@ -23,6 +23,7 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 * Configuration: kubernetes-sig-config@googlegroups.com
 * Testing: kubernetes-sig-testing@googlegroups.com
 * UI: kubernetes-sig-ui@googlegroups.com
+* Node: kubernetes-sig-node@googlegroups.com
 
 ## Other possible groups
 
