@@ -1,6 +1,6 @@
 ## Kubernetes "first responder" rotations
 
-Kubernetes has generated a lot of public traffic: email, pull-requests, bugs, etc.  So much traffic that it's becoming impossible to keep up with it all!  This is a fantastic problem to have.  In order to be sure that SOMEONE, but not EVERYONE on the team is paying attention to public traffic, we have instituted two "first responder" rotations, listed below.  Please read this page before proceeding to the pages linked below, which are specific to two rotations.
+Kubernetes has generated a lot of public traffic: email, pull-requests, bugs, etc.  So much traffic that it's becoming impossible to keep up with it all!  This is a fantastic problem to have.  In order to be sure that SOMEONE, but not EVERYONE on the team is paying attention to public traffic, we have instituted two "first responder" rotations, listed below.  Please read this page before proceeding to the pages linked below, which are specific to each rotation.
 
 Please also read our [notes on OSS collaboration](https://github.com/kubernetes/kubernetes/blob/master/docs/devel/collab.md), particularly the bits about hours.  Specifically, each rotation is expected to be active primarily during work hours, less so off hours.
 
@@ -11,7 +11,6 @@ If you can not serve your shift, and you know this ahead of time, it is your res
 If you are not on duty you *DO NOT* need to do these things.  You are free to focus on "real work".
 
 Note that Kubernetes will occasionally enter code slush/freeze, prior to milestones.  When it does, there might be changes in the instructions (assigning milestones, for instance).
-
 
 1. [Github and Build Cop Rotation](https://github.com/kubernetes/kubernetes/wiki/Github-and-Build-Cop-Rotation)
 2. [User Support Rotation](https://github.com/kubernetes/kubernetes/wiki/User-Support-Rotation)
