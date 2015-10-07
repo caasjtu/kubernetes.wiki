@@ -2,8 +2,8 @@
 
 Kubernetes has generated a lot of public traffic: email, pull-requests, bugs, etc.  So much traffic that it's becoming impossible to keep up with it all!  This is a fantastic problem to have.  In order to be sure that SOMEONE, but not EVERYONE on the team is paying attention to public traffic, we have instituted a two "first responder" rotations.
 
-[Github and Build Cop Rotation](https://github.com/kubernetes/kubernetes/wiki/Github-and-Build-Cop-Rotation)
-(https://github.com/kubernetes/kubernetes/wiki/User-Support-Rotation)
+1. [Github and Build Cop Rotation](https://github.com/kubernetes/kubernetes/wiki/Github-and-Build-Cop-Rotation)
+2. [User Support Rotation](https://github.com/kubernetes/kubernetes/wiki/User-Support-Rotation)
 
 Please read the [notes on OSS collaboration](https://github.com/kubernetes/kubernetes/blob/master/docs/devel/collab.md), particularly the bits about hours.  Specifically, each rotation is expected to be active primarily during work hours, less so off hours.
 
