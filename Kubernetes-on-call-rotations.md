@@ -6,7 +6,7 @@ Please also read our [notes on OSS collaboration](https://github.com/kubernetes/
 
 During regular workday work hours of your shift, your _primary_ responsibility is to monitor the traffic sources specific to your rotation.  You can check traffic in the evenings if you feel so inclined, but it is not expected to be as highly focused as work hours.  For weekends, you should check traffic very occasionally (e.g. once or twice a day).  Again, it is not expected to be as highly focused as workdays.  It is assumed that over time, everyone will get weekday and weekend shifts, so the workload will balance out.
 
-If you can not serve your shift, and you know this ahead of time, it is your responsibility to find someone to cover and to change the rotation.  If you have an emergency, your responsibilities fall on the primary on the other rotation, who acts as your secondary. If you need help to cover all of the tasks,  partners with oncall rotations (e.g., [Redhat](https://github.com/orgs/kubernetes/teams/rh-oncall)).
+If you can not serve your shift, and you know this ahead of time, it is your responsibility to find someone to cover and to change the rotation.  If you have an emergency, your responsibilities fall on the primary of the other rotation, who acts as your secondary. If you need help to cover all of the tasks,  partners with oncall rotations (e.g., [Redhat](https://github.com/orgs/kubernetes/teams/rh-oncall)).
 
 If you are not on duty you *DO NOT* need to do these things.  You are free to focus on "real work".
 
