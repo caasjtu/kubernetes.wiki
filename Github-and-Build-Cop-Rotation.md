@@ -28,7 +28,7 @@
 
 ## Build-copping
 
-* The [merge-bot submit queue] (https://github.com/kubernetes/contrib/tree/master/submit-queue) should auto-merge all eligible PR's for you, once they've passed all the relevant checks mentioned below, and all [critical e2e tests] (https://github.com/kubernetes/contrib/blob/master/submit-queue/pod.yaml#L16) are passing.  If the merge-bot been disabled for some reason, or tests are failing, you might need to do some manual merging to get things back on track.  The merge-bot has a [UI](http://submit-queue.k8s.io/) and [event log](http://submit-queue.k8s.io/api). 
+* The [merge-bot submit queue](http://submit-queue.k8s.io/) ([source](https://github.com/kubernetes/contrib/tree/master/submit-queue)) should auto-merge all eligible PR's for you once they've passed all the relevant checks mentioned below and all [critical e2e tests] (https://github.com/kubernetes/contrib/blob/master/submit-queue/pod.yaml#L16) are passing. If the merge-bot been disabled for some reason, or tests are failing, you might need to do some manual merging to get things back on track. 
 * If you are a weekday oncall, ensure that PRs confirming to the following pre-requisites are being merged at a reasonable rate:
   * [Have been LGTMd](https://github.com/kubernetes/kubernetes/labels/lgtm)
   * Pass Travis and Shippable.
