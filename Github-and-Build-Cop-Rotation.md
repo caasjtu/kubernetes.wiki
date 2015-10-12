@@ -8,6 +8,7 @@
 ## Traffic sources and responsibilities
 
    * GitHub [https://github.com/kubernetes/kubernetes/issues](https://github.com/kubernetes/kubernetes/issues) and [https://github.com/kubernetes/kubernetes/pulls](https://github.com/kubernetes/kubernetes/pulls):  Your job is to be the first responder to all new issues and PRs.  If you are not equipped to do this (which is fine!), it is your job to seek guidance!
+      * Support issues should be closed and redirected to Stackoverflow (see example response below).
       * All incoming issues should be tagged with the right labels:
          * a team label (team/X)
            * For issues that overlap teams, you can use multiple team labels
@@ -18,22 +19,6 @@
          * a priority label (priority/pX) is optional.  If not applied the owner of that team will manage priorities.
            * if the issue is reporting broken builds, broken e2e tests, or other obvious P0 issues, label the issue with priority/P0 and assign it to someone
          * non-P0 issues do not need a reviewer assigned initially
-         * Support issues should be closed and redirected to Stackoverflow. Example response:
->     Please re-post your question to [stackoverflow](http://stackoverflow.com/questions/tagged/kubernetes). 
-
->     We are trying to consolidate the channels to which questions for help/support are posted so that we can improve our efficiency in responding to your requests, and to make it easier for you to find answers to frequently asked questions and how to address common use cases. 
-
->     We regularly see messages posted in multiple forums, with the full response thread only in one place or, worse, spread across multiple forums. Also, the large volume of support issues on github is making it difficult for us to use issues to identify real bugs.
-
->     The Kubernetes team scans stackoverflow on a regular basis, and will try to ensure your questions don't go unanswered.
-
->     Before posting a new question, please search stackoverflow for answers to similar questions, and also familiarize yourself with:
->       * [the user guide](http://kubernetes.io/v1.0/)
->       * [the troubleshooting guide](http://kubernetes.io/v1.0/docs/troubleshooting.html)
-
->     Again, thanks for using Kubernetes.
-
->     The Kubernetes Team
       * All incoming PRs should be assigned a reviewer. 
         * unless it is a WIP (Work in Progress), RFC (Request for Comments), or design proposal.
         * An auto-assigner [should do this for you] (https://github.com/kubernetes/kubernetes/pull/12365/files)
@@ -41,6 +26,25 @@
       * Keep in mind that you can @ mention people in an issue/PR to bring it to their attention without assigning it to them. You can also @ mention github teams, such as @kubernetes/goog-ux or @kubernetes/kubectl
       * If you need help triaging an issue or PR, consult with (or assign it to) @brendandburns, @thockin, @bgrant0607, @quinton-hoole, @davidopp, @dchen1107, @lavalamp (all U.S. Pacific Time) or @fgrzadkowski (Central European Time).
       * Be fair to the next person in rotation: try to ensure that every issue that gets filed while you are on duty is handled. It's useful to query all PRs/issues without the appropriate labels (using `-label:foo` search filters).
+
+
+Example response for support issues:
+
+    Please re-post your question to [stackoverflow](http://stackoverflow.com/questions/tagged/kubernetes). 
+
+    We are trying to consolidate the channels to which questions for help/support are posted so that we can improve our efficiency in responding to your requests, and to make it easier for you to find answers to frequently asked questions and how to address common use cases. 
+
+    We regularly see messages posted in multiple forums, with the full response thread only in one place or, worse, spread across multiple forums. Also, the large volume of support issues on github is making it difficult for us to use issues to identify real bugs.
+
+    The Kubernetes team scans stackoverflow on a regular basis, and will try to ensure your questions don't go unanswered.
+
+    Before posting a new question, please search stackoverflow for answers to similar questions, and also familiarize yourself with:
+       * [the user guide](http://kubernetes.io/v1.0/)
+       * [the troubleshooting guide](http://kubernetes.io/v1.0/docs/troubleshooting.html)
+
+    Again, thanks for using Kubernetes.
+
+    The Kubernetes Team
 
 ## Build-copping
 
