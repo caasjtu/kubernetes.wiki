@@ -19,22 +19,21 @@
            * if the issue is reporting broken builds, broken e2e tests, or other obvious P0 issues, label the issue with priority/P0 and assign it to someone
          * non-P0 issues do not need a reviewer assigned initially
          * Support issues should be closed and redirected to Stackoverflow. Example response:
-> >     Please re-post your question to [stackoverflow](http://stackoverflow.com/questions/tagged/kubernetes). 
+>     Please re-post your question to [stackoverflow](http://stackoverflow.com/questions/tagged/kubernetes). 
 
-> >     We are trying to consolidate the channels to which questions for help/support are posted so that we can improve our efficiency in responding to your requests, and to make it easier for you to find answers to frequently asked questions and how to address common use cases. 
+>     We are trying to consolidate the channels to which questions for help/support are posted so that we can improve our efficiency in responding to your requests, and to make it easier for you to find answers to frequently asked questions and how to address common use cases. 
 
-> >     We regularly see messages posted in multiple forums, with the full response thread only in one place or, worse, spread across multiple forums. Also, the large volume of support issues on github is making it difficult for us to use issues to identify real bugs.
+>     We regularly see messages posted in multiple forums, with the full response thread only in one place or, worse, spread across multiple forums. Also, the large volume of support issues on github is making it difficult for us to use issues to identify real bugs.
 
-> >     The Kubernetes team scans stackoverflow on a regular basis, and will try to ensure your questions don't go unanswered.
+>     The Kubernetes team scans stackoverflow on a regular basis, and will try to ensure your questions don't go unanswered.
 
-> >     Before posting a new question, please search stackoverflow for answers to similar questions, and also familiarize yourself with:
-> >       * [the user guide](http://kubernetes.io/v1.0/)
-> >       * [the troubleshooting guide](http://kubernetes.io/v1.0/docs/troubleshooting.html)
+>     Before posting a new question, please search stackoverflow for answers to similar questions, and also familiarize yourself with:
+>       * [the user guide](http://kubernetes.io/v1.0/)
+>       * [the troubleshooting guide](http://kubernetes.io/v1.0/docs/troubleshooting.html)
 
-> >     Again, thanks for using Kubernetes.
+>     Again, thanks for using Kubernetes.
 
-> >     The Kubernetes Team
-
+>     The Kubernetes Team
       * All incoming PRs should be assigned a reviewer. 
         * unless it is a WIP (Work in Progress), RFC (Request for Comments), or design proposal.
         * An auto-assigner [should do this for you] (https://github.com/kubernetes/kubernetes/pull/12365/files)
