@@ -19,6 +19,7 @@
            * if the issue is reporting broken builds, broken e2e tests, or other obvious P0 issues, label the issue with priority/P0 and assign it to someone
          * non-P0 issues do not need a reviewer assigned initially
          * Support issues should be closed and redirected to Stackoverflow. Example response:
+
     Please re-post your question to [stackoverflow](http://stackoverflow.com/questions/tagged/kubernetes). 
 
     We are trying to consolidate the channels to which questions for help/support are posted so that we can improve our efficiency in responding to your requests, and to make it easier for you to find answers to frequently asked questions and how to address common use cases. 
@@ -34,6 +35,7 @@
     Again, thanks for using Kubernetes.
 
     The Kubernetes Team
+
       * All incoming PRs should be assigned a reviewer. 
         * unless it is a WIP (Work in Progress), RFC (Request for Comments), or design proposal.
         * An auto-assigner [should do this for you] (https://github.com/kubernetes/kubernetes/pull/12365/files)
