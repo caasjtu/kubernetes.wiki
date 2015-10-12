@@ -6,8 +6,9 @@
      * [Query for unanswered Kubernetes questions](http://stackoverflow.com/search?q=%5Bkubernetes%5D+answers%3A0)
      * Direct poorly formulated questions to [stackoverflow's tips about how to ask](http://stackoverflow.com/help/how-to-ask)
      * Direct off-topic questions to [stackoverflow's policy](http://stackoverflow.com/help/on-topic)
-   * [IRC](irc://irc.freenode.net/#google-containers) (irc.freenode.net #google-containers): Your job is to be on IRC, watching for questions and answering or redirecting as needed. Also check out the [IRC logs](https://botbot.me/freenode/google-containers/).
+   * [Slack](https://kubernetes.slack.com) (To register, use http://slack.k8s.io): Your job is to be on Slack, watching for questions and answering or redirecting as needed. Also check out the [Slack Archive](http://kubernetes.slackarchive.io/). 
    * [Email/Groups](https://groups.google.com/forum/#!forum/google-containers): Respond to any thread that has no responses and is more than 6 hours old (over time we will lengthen this timeout to allow community responses). If you are not equipped to respond, it is your job to redirect to someone who can.
+   * [Legacy] [IRC](irc://irc.freenode.net/#google-containers) (irc.freenode.net #google-containers): watch IRC for questions and try to redirect users to Slack. Also check out the [IRC logs](https://botbot.me/freenode/google-containers/).
 
 In general, try to direct support questions to:
 1. Documentation, such as the [user guide](https://github.com/kubernetes/kubernetes/blob/master/docs/user-guide/README.md) and [troubleshooting guide](https://github.com/kubernetes/kubernetes/blob/master/docs/troubleshooting.md)
