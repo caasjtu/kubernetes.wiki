@@ -1,3 +1,5 @@
 Thursdays, 10am Pacific Time
 
-Connection details TBA
+https://zoom.us/j/8684537583
+
+
