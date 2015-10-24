@@ -6,7 +6,7 @@ Tentative. Work in progress.
 
 * Wrap up features that were in flight during the 1.1 timeframe
   * Auto-scaling APIs
-  * L7 API
+  * Ingress API
   * Job API
   * ScheduledJob API
   * DaemonSet API
