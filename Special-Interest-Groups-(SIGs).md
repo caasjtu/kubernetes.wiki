@@ -24,13 +24,13 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 * Testing: kubernetes-sig-testing@googlegroups.com
 * UI: kubernetes-sig-ui@googlegroups.com
 * Node: kubernetes-sig-node@googlegroups.com
+* Big Data: kubernetes-sig-big-data@googlegroups.com
 
 ## Other possible groups
 
+* Resource management, scheduling, QoS
+* Multi-tenancy, identity, auth, security (kerberos, encryption etc)
+* Cloud provider API, cluster deployment
+* Change, event, and metric history, analytics, accounting, and reporting
 * Resource brokers: Kubernetes-Mesos, YARN
 * CLI
-* Multi-tenancy, identity, auth, security (kerberos, encryption etc)
-* Resource management, scheduling, QoS
-* Cloud provider API, cluster deployment
-* Big data workloads
-* Change, event, and metric history, analytics, accounting, and reporting
