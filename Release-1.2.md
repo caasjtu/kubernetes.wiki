@@ -5,11 +5,12 @@ Tentative. Work in progress.
   * More pods per node (for large nodes, overcommit)
 
 * Wrap up features that were in flight during the 1.1 timeframe
-  * Auto-scaling APIs
+  * Horizontal pod auto-scaling API
   * Ingress API
   * Job API
   * ScheduledJob API
   * DaemonSet API
+  * Deployment API
   * Metrics APIs
   * ConfigData API
   * Component registration API
@@ -17,10 +18,6 @@ Tentative. Work in progress.
     * New resource from template
     * Secret/config generation
     * export and convert
-  * Make it easier to update resources
-    * Declarative updates: kubectl apply
-    * kubectl edit, diff
-    * Rolling update as a service: Deployment API
 
 * Enhance extensibility
   * External node-level plugins: network, volume, container runtime, cloud provider
