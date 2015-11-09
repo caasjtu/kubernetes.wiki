@@ -13,22 +13,23 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 
 ## Groups
 
-* Auto-scaling: kubernetes-sig-autoscaling@googlegroups.com
-* Federation: kubernetes-sig-federation@googlegroups.com
-* Network: kubernetes-sig-network@googlegroups.com
+* [Auto-scaling](https://groups.google.com/forum/#!forum/kubernetes-sig-autoscaling)
+* [Federation](https://groups.google.com/forum/#!forum/kubernetes-sig-federation)
+* [Network](https://groups.google.com/forum/#!forum/kubernetes-sig-network)
 * Scalability: 
   * Slack Channel: [#sig-scale](https://kubernetes.slack.com/messages/sig-scale/). Join via http://slack.kubernetes.io/.
-  * Mailing list: [kubernetes-sig-scale@googlegroups.com](https://groups.google.com/forum/#!forum/kubernetes-sig-scale)
-* Storage: kubernetes-sig-storage@googlegroups.com
-* Configuration: kubernetes-sig-config@googlegroups.com
-* Testing: kubernetes-sig-testing@googlegroups.com
-* UI: kubernetes-sig-ui@googlegroups.com
-* Node: kubernetes-sig-node@googlegroups.com
-* Big Data: kubernetes-sig-big-data@googlegroups.com
+  * [Mailing list](https://groups.google.com/forum/#!forum/kubernetes-sig-scale)
+* [Storage](https://groups.google.com/forum/#!forum/kubernetes-sig-storage)
+* [Configuration](https://groups.google.com/forum/#!forum/kubernetes-sig-config)
+* [Testing](https://groups.google.com/forum/#!forum/kubernetes-sig-testing)
+* [UI](https://groups.google.com/forum/#!forum/kubernetes-sig-ui)
+* [Node](https://groups.google.com/forum/#!forum/kubernetes-sig-node)
+* [Big Data](https://groups.google.com/forum/#!forum/kubernetes-sig-big-data)
+* [Scheduling and resource management](https://groups.google.com/forum/#!forum/kubernetes-sig-scheduling)
 
 ## Other possible groups
 
-* Resource management, scheduling, QoS
+* QoS
 * Multi-tenancy, identity, auth, security (kerberos, encryption etc)
 * Cloud provider API, cluster deployment
 * Change, event, and metric history, analytics, accounting, and reporting
