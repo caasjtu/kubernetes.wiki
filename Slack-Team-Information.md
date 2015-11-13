@@ -4,7 +4,7 @@ Kubernetes uses [Slack](http://slack.com) for community discussions.
 
 **Access**: Once you join, the team can be found at [kubernetes.slack.io](http://kubernetes.slack.io)
 
-**Archives**: Discussions on most channels are archived at [kubernetes.slackarchive.io](http://slack.k8s.io).  Start archiving by inviting the slackarchive bot to a channel via `/invite @slackarchive`
+**Archives**: Discussions on most channels are archived at [kubernetes.slackarchive.io](http://kubernetes.slackarchive.io).  Start archiving by inviting the slackarchive bot to a channel via `/invite @slackarchive`
 
 To add new channels, contact one of the admins.  Currently that includes:
   * briangrant
