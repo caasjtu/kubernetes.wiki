@@ -26,8 +26,9 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 * [UI](https://groups.google.com/forum/#!forum/kubernetes-sig-ui)
 * [Node](https://groups.google.com/forum/#!forum/kubernetes-sig-node)
 * [Big Data](https://groups.google.com/forum/#!forum/kubernetes-sig-big-data)
-* [Scheduling and resource management](https://groups.google.com/forum/#!forum/kubernetes-sig-scheduling)
+* Scheduling and resource management
   * Slack Channel: [#sig-scheduling](https://kubernetes.slack.com/messages/sig-scheduling/). Join via http://slack.kubernetes.io/.
+  * [Mailing list](https://groups.google.com/forum/#!forum/kubernetes-sig-scheduling)
 
 ## Other possible groups
 
