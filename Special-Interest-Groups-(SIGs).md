@@ -10,6 +10,7 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 * Use existing proposal and PR process
 * Announce new SIG on kubernetes-dev@googlegroups.com and ask a repo maintainer to add it to this wiki
 * Submit a PR to add any SIG-related docs, schedules, roadmaps, etc. to docs/devel/sigs/
+* Slack activity is archived at [kubernetes.slackarchive.io](http://kubernetes.slackarchive.io).  To start archiving a new channel invite the slackarchive bot to the channel via `/invite @slackarchive`
 
 ## Groups
 
@@ -18,8 +19,11 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 * [Federation](https://groups.google.com/forum/#!forum/kubernetes-sig-federation)
 * [Network](https://groups.google.com/forum/#!forum/kubernetes-sig-network)
 * Scalability: 
-  * Slack Channel: [#sig-scale](https://kubernetes.slack.com/messages/sig-scale/). Join via http://slack.kubernetes.io/.
+  * Leads: Bob Wise (@countspongebob) and Joe Beda (@jbeda)
+  * Slack Channel: [#sig-scale](https://kubernetes.slack.com/messages/sig-scale/).  [Archive](http://kubernetes.slackarchive.io/sig-scale/)
   * [Mailing list](https://groups.google.com/forum/#!forum/kubernetes-sig-scale)
+  * Meetings: Thursdays at 9am pacific.  Contact Joe or Bob for invite. [Notes](https://docs.google.com/a/bobsplanet.com/document/d/1hEpf25qifVWztaeZPFmjNiJvPo-5JX1z0LSvvVY5G2g/edit?usp=drive_web
+)
 * [Storage](https://groups.google.com/forum/#!forum/kubernetes-sig-storage)
 * [Configuration](https://groups.google.com/forum/#!forum/kubernetes-sig-config)
 * [Testing](https://groups.google.com/forum/#!forum/kubernetes-sig-testing)
