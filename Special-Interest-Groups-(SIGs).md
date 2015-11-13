@@ -13,6 +13,7 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 
 ## Groups
 
+* [API Machinery, Plugins, Principles](https://groups.google.com/forum/#!forum/kubernetes-sig-api-machinery)
 * [Auto-scaling](https://groups.google.com/forum/#!forum/kubernetes-sig-autoscaling)
 * [Federation](https://groups.google.com/forum/#!forum/kubernetes-sig-federation)
 * [Network](https://groups.google.com/forum/#!forum/kubernetes-sig-network)
