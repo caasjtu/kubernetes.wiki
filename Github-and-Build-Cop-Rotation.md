@@ -55,13 +55,13 @@ Example response for support issues:
   * Pass Travis and Shippable.
   * Author has signed CLA if applicable.
 * If you are a weekend oncall, [never merge PRs manually](https://github.com/kubernetes/kubernetes/blob/master/docs/devel/collab.md), instead add the label "lgtm" to the PRs once they have been LGTMd and passed Travis and Shippable; this will cause merge-bot to merge them automatically (or make them easy to find by the next oncall, who will merge them).
-  * When the build is broken, roll back the PRs responsible ASAP
-  * When E2E tests are unstable, a "merge freeze" may be instituted. During a merge freeze:
-    * Who ever a PR is assigned to for review, should only label it "lgtm" but not merge it.
-    * Oncall should slowly merge LGTMd changes throughout the day while monitoring E2E to ensure stability.
-    * Ideally the E2E run should be green, but some tests are flaky and can fail randomly (not as a result of a particular change).
-      * If a large number of tests fail, or tests that normally pass fail, that is an indication that one or more of the PRs in that build might be problematic (and should be reverted).
-      * Use the Test Results Analyzer to see individual test history over time.
+* When the build is broken, roll back the PRs responsible ASAP
+* When E2E tests are unstable, a "merge freeze" may be instituted. During a merge freeze:
+  * Who ever a PR is assigned to for review, should only label it "lgtm" but not merge it.
+  * Oncall should slowly merge LGTMd changes throughout the day while monitoring E2E to ensure stability.
+  * Ideally the E2E run should be green, but some tests are flaky and can fail randomly (not as a result of a particular change).
+    * If a large number of tests fail, or tests that normally pass fail, that is an indication that one or more of the PRs in that build might be problematic (and should be reverted).
+    * Use the Test Results Analyzer to see individual test history over time.
 
 ## Contact information
 
