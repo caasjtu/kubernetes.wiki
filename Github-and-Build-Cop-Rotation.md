@@ -60,7 +60,7 @@ Example response for support issues:
   * Who ever a PR is assigned to for review, should only label it "lgtm" but not merge it.
   * Oncall should slowly merge LGTMd changes throughout the day while monitoring E2E to ensure stability.
   * Ideally the E2E run should be green, but some tests are flaky and can fail randomly (not as a result of a particular change).
-    * If a large number of tests fail, or tests that normally pass fail, that is an indication that one or more of the PRs in that build might be problematic (and should be reverted).
+    * If a large number of tests fail, or tests that normally pass fail, that is an indication that one or more of the PR(s) in that build might be problematic (and should be reverted).
     * Use the Test Results Analyzer to see individual test history over time.
 
 ## Contact information
