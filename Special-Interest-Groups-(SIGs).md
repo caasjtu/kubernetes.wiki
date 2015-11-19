@@ -33,6 +33,7 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 * Scheduling and resource management
   * Slack Channel: [#sig-scheduling](https://kubernetes.slack.com/messages/sig-scheduling/). Join via http://slack.kubernetes.io/.
   * [Mailing list](https://groups.google.com/forum/#!forum/kubernetes-sig-scheduling)
+  * Meetings alternate between Mondays at 1 PM PT and Wednesdays at 12:30 AM PT. First Monday meeting is Dec 7, first Wednesday meeting is Dec 16.
 
 ## Other possible groups
 
